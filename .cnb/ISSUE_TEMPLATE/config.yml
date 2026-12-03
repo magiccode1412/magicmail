@@ -1,0 +1,8 @@
+blank_issues_enabled: false # 是否允许创建空白 Issue，默认 true
+contact_links:
+  - name: 项目文档（正式版）
+    url: https://magicmail.160621.xyz/
+    about: 使用过程中遇到的问题，可以在这里获取帮助
+  - name: 项目文档（开发版）
+    url: https://dev-magicmail.160621.xyz/
+    about: 使用过程中遇到的问题，可以在这里获取帮助
